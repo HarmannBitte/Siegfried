@@ -301,6 +301,33 @@ ORTE = [
  "A tourist narrative connecting Xanten, Worms, Königswinter and the Odenwald as a 'Nibelungen Route'."),
 ]
 
+COMICS = [
+("Riyoko Ikeda: ‚Nibelung no Yubiwa / The Ring of the Nibelung‘ (ニーベルンクの指輪)", "2000 (Shueisha, ‚You‘; 4 Bände, vollständig)", "Riyoko Ikeda (Zeichnungen: Erika Miyamoto)", "Manga (Josei)", "Japanisch",
+ "Manga-Adaption von Wagners Ring um Siegfried, Mime, Wotan und Brünhild – die Nibelungensage im japanischen Shojo/Josei-Manga; lizenzierte englische Fassung.",
+ "A manga adaptation of Wagner's Ring about Siegfried, Mime, Wotan and Brünhild – the Nibelungen legend in Japanese josei manga; licensed in English."),
+("Leiji Matsumoto: ‚The Ring of the Nibelung / Nīberungo no Yubiwa‘ (Harlock-Saga-Manga)", "1990–2002 (Shinchosha; 8 Bände, unvollendet)", "Leiji Matsumoto", "Manga (Science-Fiction-Adaption)", "Japanisch",
+ "Wagners Ring im Universum des Weltraumpiraten Captain Harlock: Rheingold (1990/91), Walküre (1997/98), Siegfried (2001), Götterdämmerung (2001/02, abgebrochen); französische Ausgabe bei Kana.",
+ "Wagner's Ring in the universe of space pirate Captain Harlock: Rheingold (1990/91), Walküre (1997/98), Siegfried (2001), Götterdämmerung (2001/02, unfinished); French edition by Kana."),
+("Harlock Saga (OVA)", "1999 (6 Episoden, Studio March)", "Regie: Yoshio Takeuchi (nach Matsumoto)", "Original Video Animation", "Japanisch/Englisch",
+ "Anime-Adaption des Rheingold-Teils der Matsumoto-Manga-Serie mit Wotan, Alberich, Fafner und Fasolt als Figuren.",
+ "The anime adaptation of the Rheingold part of Matsumoto's manga, featuring Wotan, Alberich, Fafner and Fasolt."),
+("Rosen Garten Saga", "seit 2019 ff.", "Manga (Autorengespann)", "Manga", "Japanisch",
+ "Manga, der während und nach dem Nibelungenlied spielt – junge japanische Aneignung des Stoffs im Pop-Kult-Gewand.",
+ "A manga set during and after the Nibelungenlied – a young Japanese appropriation of the material in pop-culture dress."),
+("Numa Sadoul & France Renoncé: ‚The Ring of the Nibelung / L'Anneau du Nibelung‘", "1982–1984", "Numa Sadoul (Text), France Renoncé (Zeichnung)", "Comicserie", "Französisch",
+ "Erste große Comic-Adaption des Nibelungenstoffs in Frankreich.",
+ "The first major French comic adaptation of the Nibelungen material."),
+("Sébastien Ferran: ‚The Ring of the Nibelung / L'Anneau du Nibelung‘", "2007–2013", "Sébastien Ferran", "Comicserie", "Französisch",
+ "Mehrteilige französische Comic-Adaption des Nibelungenlieds.",
+ "A multi-part French comic adaptation of the Nibelungenlied."),
+("Nicolas Jarry & Didier Graffet: ‚The Ring of the Nibelung‘", "2008", "Nicolas Jarry (Text), Didier Graffet (Bilder)", "Bilderbuch / Illustration", "Französisch/Englisch",
+ "Opulent illustriertes Bilderbuch zur Sage – Beispiel der neuen Nibelungen-Buchkunst.",
+ "An opulently illustrated picture book of the legend – an example of new Nibelungen book art."),
+("P. Craig Russell: ‚The Ring of the Nibelung‘", "um 2000–2002 (Dark Horse)", "P. Craig Russell", "Graphic Novel (4 Teile nach Wagner)", "Englisch",
+ "Graphic-Novel-Adaption von Wagners Tetralogie durch den renommierten Comic-Artisten – bekannteste englischsprachige Comicfassung.",
+ "A graphic-novel adaptation of Wagner's tetralogy by the renowned comic artist – the best-known English-language comic version."),
+]
+
 POP = [
 ("Prinz Siegfried in Tschaikowskys ‚Schwanensee‘", "1877", "Pjotr I. Tschaikowski", "Ballett (Namensvetter)", "—",
  "Der tragische Prinz Siegfried des Balletts – ferne, aber wirkmächtige Namensverwandtschaft mit dem Drachentöter.",

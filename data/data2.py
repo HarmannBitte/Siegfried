@@ -56,6 +56,9 @@ LIT = [
 ("Nibelungen-Romanziers des 19. Jahrhunderts", "19. Jh.", "verschiedene (u. a. Franz Keim, Kolportage)", "Romane, Volksbücher, Fortsetzungshefte", "Deutsch",
  "Breite belletristische Verarbeitung des Stoffs zwischen Biedermeier und Kaiserreich – Vorstufe der Hebbel/Wagner-Bewegung.",
  "A broad belletristic treatment of the material between Biedermeier and Empire – a precursor to the Hebbel/Wagner movement."),
+("‚Wagner's Ring in 1848: New Translations of The Nibelung Myth and Siegfried's Death‘", "2002", "hrsg. v. Edward R. Haymes u. a. (Studies in German Literature Linguistics and Culture)", "Quellenedition/Übersetzung", "Englisch/Deutsch",
+ "Erste englische Edition von Wagners 1848er Entwürften (‚Der Nibelungen-Mythus‘, ‚Siegfrieds Tod‘) – Schlüssel zur Ring-Entstehung.",
+ "The first English edition of Wagner's 1848 drafts ('The Nibelung Myth', 'Siegfried's Death') – a key to the Ring's genesis."),
 ]
 
 MUSIK = [

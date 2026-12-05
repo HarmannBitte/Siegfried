@@ -26,10 +26,11 @@ KAPITEL = [
     ("Kapitel 8 · Bühne & Festspiele", data3.BUEHNE),
     ("Kapitel 9 · Film & Fernsehen", data3.FILM),
     ("Kapitel 10 · Bildende Kunst & Illustration", data3.KUNST),
-    ("Kapitel 11 · Spiele", data3.SPIELE),
-    ("Kapitel 12 · Wissenschaft & Forschung", data3.WISS),
-    ("Kapitel 13 · Orte, Museen & Denkmäler", data3.ORTE),
-    ("Kapitel 14 · Erbe, Politik & Populärkultur", data3.POP),
+    ("Kapitel 11 · Comics, Manga & Graphic Novels", data3.COMICS),
+    ("Kapitel 12 · Spiele", data3.SPIELE),
+    ("Kapitel 13 · Wissenschaft & Forschung", data3.WISS),
+    ("Kapitel 14 · Orte, Museen & Denkmäler", data3.ORTE),
+    ("Kapitel 15 · Erbe, Politik & Populärkultur", data3.POP),
 ]
 
 BILDUNTITEL = {
@@ -146,7 +147,7 @@ def build_docx(pfad, gesamt, zaehler):
     s = doc.add_paragraph(); s.alignment = WD_ALIGN_PARAGRAPH.CENTER
     r = s.add_run(f"Alles, was rund um Siegfried und die Nibelungensage je geschaffen wurde\n"
                   f"Everything ever created around Siegfried and the Nibelungen legend\n\n"
-                  f"Vollständiger Katalog: {gesamt} Werke, Quellen, Orte und Zeugnisse in 14 Kapiteln\n"
+                  f"Vollständiger Katalog: {gesamt} Werke, Quellen, Orte und Zeugnisse in 15 Kapiteln\n"
                   f"{date.today().strftime('%d.%m.%Y')}")
     r.font.size = Pt(11); r.italic = True
     doc.add_page_break()
