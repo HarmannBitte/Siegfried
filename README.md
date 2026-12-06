@@ -1,6 +1,6 @@
 # Siegfried & Nibelungen — Die große Sammlung
 
-**Alles, was rund um Siegfried und die Nibelungensage je geschaffen wurde — 593 dokumentierte Werke, Quellen, Orte und Zeugnisse in 15 Kapiteln.**
+**Alles, was rund um Siegfried und die Nibelungensage je geschaffen wurde — 610 dokumentierte Werke, Quellen, Orte und Zeugnisse in 15 Kapiteln.**
 
 Zweisprachiger Katalog (deutsche Beschreibung + englische Summary je Eintrag), illustriert mit 16 gesammelten Bilddokumenten.
 
@@ -9,7 +9,7 @@ Zweisprachiger Katalog (deutsche Beschreibung + englische Summary je Eintrag), i
 | Datei | Beschreibung |
 |---|---|
 | `Nibelungen-Sammlung.docx` | Illustrierter zweisprachiger Katalog (DE-Beschreibung + EN-Summary je Eintrag), mit 16 Bildtafeln |
-| `Nibelungen-Masterliste.xlsx` | Sortier-/filterbare Datenbank aller 593 Einträge (Blätter: Gesamtliste, Statistik, Bildindex) |
+| `Nibelungen-Masterliste.xlsx` | Sortier-/filterbare Datenbank aller 610 Einträge (Blätter: Gesamtliste, Statistik, Bildindex) |
 | `bilder/` | 16 gesammelte Bilddokumente aus gemeinfreien Quellen (Wikimedia Commons) |
 | `data/` + `build.py` | Reproduzierbare Quelldaten und Skript, das beide Dokumente neu erzeugen (`python3 build.py`) |
 
@@ -17,11 +17,11 @@ Zweisprachiger Katalog (deutsche Beschreibung + englische Summary je Eintrag), i
 
 | Kapitel | Einträge |
 |---|---|
-| Quellen: Texte & Handschriften | 68 |
-| Heldenbuch, Lied & Volksbuch | 9 |
+| Quellen: Texte & Handschriften | 80 |
+| Heldenbuch, Lied & Volksbuch | 10 |
 | Editionen & Übersetzungen | 68 |
-| Literatur & Dramatik | 20 |
-| Musik & Oper | 50 |
+| Literatur & Dramatik | 21 |
+| Musik & Oper | 53 |
 | Aufnahmen & Interpretationen | 215 |
 | Hörbücher & Vertonungen | 7 |
 | Bühne & Festspiele | 12 |
@@ -45,3 +45,4 @@ Zweisprachiger Katalog (deutsche Beschreibung + englische Summary je Eintrag), i
 pip install python-docx openpyxl
 python3 build.py
 ```
+- **v1.4 (audit)** — 610 Einträge: Volltext-Audit aller Listen füllte 17 nachgewiesene Lücken — Edda-Lieder (Grípisspó, Sigurðarkviða en skamma), Völsunga saga (Quelle), Nornagests þáttr, Gesta Danorum, Waltharius, Alpharts Tod, Ortnit, Wolfdietrich, Laurin, Virginal, Volksballade ‚Siegfrieds Brautfahrt‘, ‚Buch der Helden‘ 1491, Giraudoux ‚Siegfried‘ 1928, Zöllner (Kantaten: König Sigurds Brautfahrt, Der junge Siegfried, Die Hunnenschlacht)
