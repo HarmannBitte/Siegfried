@@ -8,6 +8,10 @@ try:
     import data5
 except ImportError:
     data5 = None
+try:
+    import data6
+except ImportError:
+    data6 = None
 
 from docx import Document
 from docx.shared import Pt, Cm, RGBColor
@@ -45,6 +49,11 @@ if data5:
     data2.AUFNAHME.extend(data5.DISKO)      # vollständige Diskographie
     data3.KUNST.extend(data5.KUNST_X)       # Museum-Bestände
     data3.WISS.extend(data5.FORSCH)         # erweiterte Forschung
+
+# Exhaustive Expansion II: vollständige Einzel-Diskographien + Künstlerregister
+if data6:
+    data2.AUFNAHME.extend(data6.DISK_ALL)   # alle Einzelaufnahmen (4 Opern)
+    data3.KUNST.extend(data6.KUENSTLER)     # alle weiteren Künstler
 
 BILDUNTITEL = {
     "01_nibelungenlied_codex_c.jpg": "Nibelungenlied, Handschrift C (Cod. Donaueschingen 63), Fol. 1r – Badische Landesbibliothek Karlsruhe (UNESCO-Weltdokumentenerbe)",

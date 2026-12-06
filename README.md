@@ -1,6 +1,6 @@
 # Siegfried & Nibelungen — Die große Sammlung
 
-**Alles, was rund um Siegfried und die Nibelungensage je geschaffen wurde — 401 dokumentierte Werke, Quellen, Orte und Zeugnisse in 15 Kapiteln.**
+**Alles, was rund um Siegfried und die Nibelungensage je geschaffen wurde — 593 dokumentierte Werke, Quellen, Orte und Zeugnisse in 15 Kapiteln.**
 
 Zweisprachiger Katalog (deutsche Beschreibung + englische Summary je Eintrag), illustriert mit 16 gesammelten Bilddokumenten.
 
@@ -9,7 +9,7 @@ Zweisprachiger Katalog (deutsche Beschreibung + englische Summary je Eintrag), i
 | Datei | Beschreibung |
 |---|---|
 | `Nibelungen-Sammlung.docx` | Illustrierter zweisprachiger Katalog (DE-Beschreibung + EN-Summary je Eintrag), mit 16 Bildtafeln |
-| `Nibelungen-Masterliste.xlsx` | Sortier-/filterbare Datenbank aller 401 Einträge (Blätter: Gesamtliste, Statistik, Bildindex) |
+| `Nibelungen-Masterliste.xlsx` | Sortier-/filterbare Datenbank aller 593 Einträge (Blätter: Gesamtliste, Statistik, Bildindex) |
 | `bilder/` | 16 gesammelte Bilddokumente aus gemeinfreien Quellen (Wikimedia Commons) |
 | `data/` + `build.py` | Reproduzierbare Quelldaten und Skript, das beide Dokumente neu erzeugen (`python3 build.py`) |
 
@@ -22,11 +22,11 @@ Zweisprachiger Katalog (deutsche Beschreibung + englische Summary je Eintrag), i
 | Editionen & Übersetzungen | 68 |
 | Literatur & Dramatik | 20 |
 | Musik & Oper | 50 |
-| Aufnahmen & Interpretationen | 51 |
+| Aufnahmen & Interpretationen | 215 |
 | Hörbücher & Vertonungen | 7 |
 | Bühne & Festspiele | 12 |
 | Film & Fernsehen | 16 |
-| Bildende Kunst & Illustration | 27 |
+| Bildende Kunst & Illustration | 55 |
 | Comics, Manga & Graphic Novels | 8 |
 | Spiele | 7 |
 | Wissenschaft & Forschung | 34 |
@@ -36,7 +36,8 @@ Zweisprachiger Katalog (deutsche Beschreibung + englische Summary je Eintrag), i
 ## Update-Log
 - **v1** — 288 Einträge, 14 Kapitel
 - **v1.1** — 297 Einträge: Kapitel „Comics, Manga & Graphic Novels" ergänzt (8 Einträge), LIT-Eintrag „Wagner's Ring in 1848" ergänzt
-- **v1.2 (exhaustive)** — 401 Einträge: alle „repräsentativen" Bereiche vollständig ausgefüllt — vollständiger Handschriftenkatalog aller 37 Textzeugen mit Siglen und Signaturen (Kap. 1), vollständige Diskographie der 33 Gesamtzyklen + 10 Video-Ringe + ausgewählte Einzelaufnahmen (Kap. 6), Übersetzungsregister DE/IT/RU/ES/FR + Weltregister (Kap. 3), Forschungsapparate (Kap. 13), Museum-Bestände (Kap. 10)
+- **v1.2 (exhaustive)** — 401 Einträge: Handschriftenkatalog aller 37 Textzeugen (Kap. 1), 33 Gesamtzyklen + Video-Ringe (Kap. 6), Übersetzungsregister (Kap. 3), Forschungsapparate (Kap. 13), Museum-Bestände (Kap. 10)
+- **v1.3 (every last one)** — 593 Einträge: **vollständige Einzel-Diskographien** aller vier Ring-Opern (164 Aufnahmezeilen mit Dirigent, Haus, vollständiger Besetzung und Label, 1937–2022, nach den Wikipedia-Diskographien/Operadis; Kap. 6) + **Künstlerregister** (28 Einträge: Makart, Cornelius, Rethel, Gangloff, Sattler, Egusquiza, Rubenstein, Wagner/Passau, Dachauer, Anker Eli Petersen, Pyle, Lauffer, Zorn, Peters, Rolle, Nettlich, Gaul, Körner, Hendrich, Feuerbach/Gudrun, Marmorpalais-Fresken u. a.; Kap. 10)
 
 ## Neu erzeugen / Rebuild
 
