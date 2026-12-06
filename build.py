@@ -16,6 +16,16 @@ try:
     import data7
 except ImportError:
     data7 = None
+try:
+    import data8
+except ImportError:
+    data8 = None
+
+def detail_for(titel):
+    if not data8:
+        return ""
+    best = max((k for k in data8.DETAIL if k in titel), key=len, default=None)
+    return data8.DETAIL.get(best, "") if best else ""
 
 from docx import Document
 from docx.shared import Pt, Cm, RGBColor
@@ -66,6 +76,12 @@ if data7:
     data2.LIT.extend(data7.LIT_X2)
     data2.MUSIK.extend(data7.MUSIK_X2)
 
+# Expansion IV: Tiefenanreicherung + Nachträge
+if data8:
+    data1.ED.extend(data8.ED_X2)
+    data3.FILM.extend(data8.FILM_X2)
+    data3.POP.extend(data8.POP_X2)
+
 BILDUNTITEL = {
     "01_nibelungenlied_codex_c.jpg": "Nibelungenlied, Handschrift C (Cod. Donaueschingen 63), Fol. 1r – Badische Landesbibliothek Karlsruhe (UNESCO-Weltdokumentenerbe)",
     "02_codex_a_muenchen.jpg": "Nibelungenlied, Leithandschrift A (BSB Cgm 34), Bl. 1r – Bayerische Staatsbibliothek München (UNESCO-Weltdokumentenerbe)",
@@ -91,7 +107,7 @@ def build_xlsx(pfad):
     ws = wb.active
     ws.title = "Gesamtliste"
     headers = ["Nr.", "Kapitel", "Titel", "Jahr / Zeit", "Urheber", "Medium / Gattung",
-               "Sprache", "Beschreibung (DE)", "Summary (EN)"]
+               "Sprache", "Beschreibung (DE)", "Summary (EN)", "Details"]
     ws.append(headers)
     hf = Font(bold=True, color="FFFFFF")
     hfill = PatternFill("solid", fgColor="4A3B2A")
@@ -106,8 +122,8 @@ def build_xlsx(pfad):
         kat_zaehler[kap] = len(eintraege)
         for t, jahr, urh, med, spr, de, en in eintraege:
             nr += 1
-            ws.append([nr, kap.split("·")[0].strip(), t, jahr, urh, med, spr, de, en])
-    widths = [6, 12, 52, 22, 42, 38, 18, 90, 90]
+            ws.append([nr, kap.split("·")[0].strip(), t, jahr, urh, med, spr, de, en, detail_for(t)])
+    widths = [6, 12, 52, 22, 42, 38, 18, 90, 90, 70]
     for i, w in enumerate(widths, 1):
         ws.column_dimensions[get_column_letter(i)].width = w
     for row in ws.iter_rows(min_row=2):
@@ -152,6 +168,13 @@ def add_entry(doc, t, jahr, urh, med, spr, de, en):
     mr.font.size = Pt(9)
     mr.font.color.rgb = RGBColor(0x70, 0x5A, 0x3C)
     meta.paragraph_format.space_after = Pt(2)
+    det = detail_for(t)
+    if det:
+        dt = doc.add_paragraph()
+        dr = dt.add_run("Details: " + det)
+        dr.font.size = Pt(8.5)
+        dr.font.color.rgb = RGBColor(0x33, 0x55, 0x33)
+        dt.paragraph_format.space_after = Pt(2)
     pd = doc.add_paragraph(de)
     pd.paragraph_format.space_after = Pt(2)
     for r_ in pd.runs: r_.font.size = Pt(10)
