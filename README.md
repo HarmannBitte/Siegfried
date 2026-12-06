@@ -1,42 +1,46 @@
-# Siegfried & die Nibelungensage — Die große Sammlung
+# Siegfried & Nibelungen — Die große Sammlung
 
-**Alles, was rund um Siegfried und die Nibelungensage je geschaffen wurde — 297 dokumentierte Werke, Quellen, Orte und Zeugnisse in 15 Kapiteln.**
+**Alles, was rund um Siegfried und die Nibelungensage je geschaffen wurde — 401 dokumentierte Werke, Quellen, Orte und Zeugnisse in 15 Kapiteln.**
 
-*Everything ever created around Siegfried and the Nibelungen legend — 297 documented works, sources, places and testimonies in 15 chapters.*
+Zweisprachiger Katalog (deutsche Beschreibung + englische Summary je Eintrag), illustriert mit 16 gesammelten Bilddokumenten.
 
-Recherche-Datum: Dezember 2026 · Erstellt mit Arena.ai Agent Mode
-
----
-
-## Inhalte / Contents
+## Dateien / Files
 
 | Datei | Beschreibung |
 |---|---|
 | `Nibelungen-Sammlung.docx` | Illustrierter zweisprachiger Katalog (DE-Beschreibung + EN-Summary je Eintrag), mit 16 Bildtafeln |
-| `Nibelungen-Masterliste.xlsx` | Sortier-/filterbare Datenbank aller 297 Einträge (Blätter: Gesamtliste, Statistik, Bildindex) |
+| `Nibelungen-Masterliste.xlsx` | Sortier-/filterbare Datenbank aller 401 Einträge (Blätter: Gesamtliste, Statistik, Bildindex) |
 | `bilder/` | 16 gesammelte Bilddokumente aus gemeinfreien Quellen (Wikimedia Commons) |
-| `data/` + `build.py` | Reproduzierbare Quelldaten und Skript, das beide Dokumente neu erzeugt (`python3 build.py`) |
+| `data/` + `build.py` | Reproduzierbare Quelldaten und Skript, das beide Dokumente neu erzeugen (`python3 build.py`) |
 
 ## Kapitel / Chapters
 
-1. Die Quellen: Mittelalterliche Texte & Handschriften (45) — Nibelungenlied A/B/C, Eddalieder, Völsunga saga, Þiðreks saga, Waltharius, Beowulf/Waldere, färöische Balladen …
-2. Zwischen Mittelalter und Moderne (9) — Hürnen Seyfrit, Hans Sachs, Volksbuch, Heldenbuch
-3. Wiederentdeckung, Editionen & Übersetzungen (41) — Obereit 1755, Lachmann, Simrock, Hatto, Ryder, Raffel, Edwards …
-4. Literatur & Dramatik (19) — Hebbel, Morris, Tolkien, Hohlbein, Draesner …
-5. Musik & Oper (50) — Wagner, Reyer, d'Albert, Oscar Straus, Metal & Folk …
-6. Aufnahmen & Interpretationen (18) — Solti, Furtwängler, Karajan, Böhm, Boulez, Levine …
-7. Hörkultur (7)
-8. Bühne & Festspiele (12) — Bayreuth 1876, Chéreau, Nibelungenfestspiele Worms …
-9. Film & Fernsehen (16) — Lang 1924, Reinl 1966, Dark Kingdom 2004, Hagen 2024/25 …
-10. Bildende Kunst & Illustration (20) — Schnorr, Kaulbach, Czeschka, Rackham, Barlach …
-11. Comics, Manga & Graphic Novels (8) — Ikeda, Matsumoto/Harlock Saga, Sadoul, Ferran, P. Craig Russell …
-12. Spiele (7) — Ring (Cryo 1998), SoulCalibur, Fate/Grand Order …
-13. Wissenschaft & Forschung (21) — Lachmann bis Jan-Dirk Müller 2023
-14. Orte, Museen & Denkmäler (18) — Worms, Xanten, Drachenfels, UNESCO-Erbe …
-15. Erbe, Politik & Populärkultur (6)
+| Kapitel | Einträge |
+|---|---|
+| Quellen: Texte & Handschriften | 68 |
+| Heldenbuch, Lied & Volksbuch | 9 |
+| Editionen & Übersetzungen | 68 |
+| Literatur & Dramatik | 20 |
+| Musik & Oper | 50 |
+| Aufnahmen & Interpretationen | 51 |
+| Hörbücher & Vertonungen | 7 |
+| Bühne & Festspiele | 12 |
+| Film & Fernsehen | 16 |
+| Bildende Kunst & Illustration | 27 |
+| Comics, Manga & Graphic Novels | 8 |
+| Spiele | 7 |
+| Wissenschaft & Forschung | 34 |
+| Orte, Museen & Denkmäler | 18 |
+| Erbe, Politik & Populärkultur | 6 |
 
-## Quellenlage / Sources
+## Update-Log
+- **v1** — 288 Einträge, 14 Kapitel
+- **v1.1** — 297 Einträge: Kapitel „Comics, Manga & Graphic Novels" ergänzt (8 Einträge), LIT-Eintrag „Wagner's Ring in 1848" ergänzt
+- **v1.2 (exhaustive)** — 401 Einträge: alle „repräsentativen" Bereiche vollständig ausgefüllt — vollständiger Handschriftenkatalog aller 37 Textzeugen mit Siglen und Signaturen (Kap. 1), vollständige Diskographie der 33 Gesamtzyklen + 10 Video-Ringe + ausgewählte Einzelaufnahmen (Kap. 6), Übersetzungsregister DE/IT/RU/ES/FR + Weltregister (Kap. 3), Forschungsapparate (Kap. 13), Museum-Bestände (Kap. 10)
 
-UNESCO Memory of the World (2009), Bayerische Staatsbibliothek (Cgm 34/31), Badische Landesbibliothek Karlsruhe (Cod. Donaueschingen 63, Sammlung Nibelungen), Stiftsbibliothek St. Gallen (Cod. Sang. 857), Gunter Grimm u. a.: Synopse der Nibelungen-Rezeption (nibelungenrezeption.de), Gentry/McConnell/Müller/Wunderlich: *The Nibelungen Tradition. An Encyclopedia* (Routledge), sowie Film-, Musik- und Kunstgeschichte (Einzelquellen im Katalog-Anhang).
+## Neu erzeugen / Rebuild
 
-Alle Bilder gemeinfrei oder CC-lizenziert (Wikimedia Commons).
+```
+pip install python-docx openpyxl
+python3 build.py
+```

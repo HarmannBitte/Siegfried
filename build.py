@@ -4,6 +4,10 @@ import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "data"))
 from datetime import date
 import data1, data2, data3
+try:
+    import data5
+except ImportError:
+    data5 = None
 
 from docx import Document
 from docx.shared import Pt, Cm, RGBColor
@@ -32,6 +36,15 @@ KAPITEL = [
     ("Kapitel 14 · Orte, Museen & Denkmäler", data3.ORTE),
     ("Kapitel 15 · Erbe, Politik & Populärkultur", data3.POP),
 ]
+
+# Exhaustive Expansion: Katalogzeilen in die passenden Kapitel einhängen
+if data5:
+    data1.QU.extend(data5.MANUSKRIPTE)      # Handschriften-Katalog
+    data1.ED.extend(data5.TRANS)            # Übersetzungs- & Editionsregister
+    data2.LIT.extend(data5.LIT_X)           # Fouqué u. a.
+    data2.AUFNAHME.extend(data5.DISKO)      # vollständige Diskographie
+    data3.KUNST.extend(data5.KUNST_X)       # Museum-Bestände
+    data3.WISS.extend(data5.FORSCH)         # erweiterte Forschung
 
 BILDUNTITEL = {
     "01_nibelungenlied_codex_c.jpg": "Nibelungenlied, Handschrift C (Cod. Donaueschingen 63), Fol. 1r – Badische Landesbibliothek Karlsruhe (UNESCO-Weltdokumentenerbe)",
