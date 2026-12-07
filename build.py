@@ -82,6 +82,16 @@ if data8:
     data3.FILM.extend(data8.FILM_X2)
     data3.POP.extend(data8.POP_X2)
 
+# Expansion V: Illustratoren-Vollständigung
+try:
+    import data9
+except ImportError:
+    data9 = None
+if data9:
+    data3.KUNST.extend(data9.KUENSTLER_X)
+    data1.ED.extend(data9.ED_X3)
+    data8.DETAIL.update(data9.DETAIL9)
+
 BILDUNTITEL = {
     "01_nibelungenlied_codex_c.jpg": "Nibelungenlied, Handschrift C (Cod. Donaueschingen 63), Fol. 1r – Badische Landesbibliothek Karlsruhe (UNESCO-Weltdokumentenerbe)",
     "02_codex_a_muenchen.jpg": "Nibelungenlied, Leithandschrift A (BSB Cgm 34), Bl. 1r – Bayerische Staatsbibliothek München (UNESCO-Weltdokumentenerbe)",
