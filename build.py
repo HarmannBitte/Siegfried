@@ -101,6 +101,15 @@ if data10:
     data3.KUNST.extend(data10.KUENSTLER_XX)
     data8.DETAIL.update(data10.DETAIL10)
 
+# Expansion VII: Rackham-Tafelverzeichnis
+try:
+    import data11
+except ImportError:
+    data11 = None
+if data11:
+    data3.KUNST.extend(data11.KUENSTLER_XXX)
+    data8.DETAIL.update(data11.DETAIL11)
+
 BILDUNTITEL = {
     "01_nibelungenlied_codex_c.jpg": "Nibelungenlied, Handschrift C (Cod. Donaueschingen 63), Fol. 1r – Badische Landesbibliothek Karlsruhe (UNESCO-Weltdokumentenerbe)",
     "02_codex_a_muenchen.jpg": "Nibelungenlied, Leithandschrift A (BSB Cgm 34), Bl. 1r – Bayerische Staatsbibliothek München (UNESCO-Weltdokumentenerbe)",
@@ -118,6 +127,9 @@ BILDUNTITEL = {
     "17_hebbel_nibelungen.jpg": "Hebbel, Die Nibelungen – historische Bühnenillustration (Siegfried und Kriemhilde)",
     "18_codex_regius.jpg": "Codex Regius der Älteren Edda – Heimstätte der Sigurdlieder",
     "20_worms_nibelungenmuseum.jpg": "Das Nibelungenmuseum Worms an der Stauferstadtmauer",
+    "rackham_siegfried_p120.jpg": "Arthur Rackham: 'Siegfried hands the drinking-horn back to Gutrune' (Siegfried & the Twilight of the Gods, 1911)",
+    "rackham_rhinegold_p044.jpg": "Arthur Rackham: Tafel zu The Rhinegold & The Valkyrie (1910)",
+    "rackham_hagen_ortlieb.jpg": "Arthur Rackham: 'Hagen slays Ortlieb' (Götterdämmerung-Szene)",
 }
 
 # ---------------------------------------------------------------- XLSX
