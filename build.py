@@ -121,6 +121,14 @@ if data11:
     data3.KUNST.extend(data11.KUENSTLER_XXX)
     data8.DETAIL.update(data11.DETAIL11)
 
+# Expansion VIII: Detail-Ebene für die restlichen Kapitel
+try:
+    import data13
+except ImportError:
+    data13 = None
+if data13:
+    data8.DETAIL.update(data13.DETAIL13)
+
 BILDUNTITEL = {
     "01_nibelungenlied_codex_c.jpg": "Nibelungenlied, Handschrift C (Cod. Donaueschingen 63), Fol. 1r – Badische Landesbibliothek Karlsruhe (UNESCO-Weltdokumentenerbe)",
     "02_codex_a_muenchen.jpg": "Nibelungenlied, Leithandschrift A (BSB Cgm 34), Bl. 1r – Bayerische Staatsbibliothek München (UNESCO-Weltdokumentenerbe)",
