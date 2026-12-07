@@ -1,6 +1,6 @@
 # Siegfried & Nibelungen — Die große Sammlung
 
-**Alles, was rund um Siegfried und die Nibelungensage je geschaffen wurde — 626 dokumentierte Werke, Quellen, Orte und Zeugnisse in 15 Kapiteln.**
+**Alles, was rund um Siegfried und die Nibelungensage je geschaffen wurde — 627 dokumentierte Werke, Quellen, Orte und Zeugnisse in 15 Kapiteln.**
 
 Zweisprachiger Katalog (deutsche Beschreibung + englische Summary je Eintrag), illustriert mit 16 gesammelten Bilddokumenten.
 
@@ -9,7 +9,7 @@ Zweisprachiger Katalog (deutsche Beschreibung + englische Summary je Eintrag), i
 | Datei | Beschreibung |
 |---|---|
 | `Nibelungen-Sammlung.docx` | Illustrierter zweisprachiger Katalog (DE-Beschreibung + EN-Summary je Eintrag), mit 16 Bildtafeln |
-| `Nibelungen-Masterliste.xlsx` | Sortier-/filterbare Datenbank aller 626 Einträge (Blätter: Gesamtliste, Statistik, Bildindex) |
+| `Nibelungen-Masterliste.xlsx` | Sortier-/filterbare Datenbank aller 627 Einträge (Blätter: Gesamtliste, Statistik, Bildindex) |
 | `bilder/` | 16 gesammelte Bilddokumente aus gemeinfreien Quellen (Wikimedia Commons) |
 | `data/` + `build.py` | Reproduzierbare Quelldaten und Skript, das beide Dokumente neu erzeugen (`python3 build.py`) |
 
@@ -26,7 +26,7 @@ Zweisprachiger Katalog (deutsche Beschreibung + englische Summary je Eintrag), i
 | Hörbücher & Vertonungen | 7 |
 | Bühne & Festspiele | 12 |
 | Film & Fernsehen | 17 |
-| Bildende Kunst & Illustration | 67 |
+| Bildende Kunst & Illustration | 68 |
 | Comics, Manga & Graphic Novels | 8 |
 | Spiele | 7 |
 | Wissenschaft & Forschung | 34 |
@@ -48,3 +48,4 @@ python3 build.py
 - **v1.4 (audit)** — 610 Einträge: Volltext-Audit aller Listen füllte 17 nachgewiesene Lücken — Edda-Lieder (Grípisspó, Sigurðarkviða en skamma), Völsunga saga (Quelle), Nornagests þáttr, Gesta Danorum, Waltharius, Alpharts Tod, Ortnit, Wolfdietrich, Laurin, Virginal, Volksballade ‚Siegfrieds Brautfahrt‘, ‚Buch der Helden‘ 1491, Giraudoux ‚Siegfried‘ 1928, Zöllner (Kantaten: König Sigurds Brautfahrt, Der junge Siegfried, Die Hunnenschlacht)
 - **v1.5 (depth pass I)** — 613 Einträge: Detail-Ebene (docx „Details:"-Zeile + xlsx-Spalte „Details") mit Verlagen, Signaturen, UA-Daten und Provenienz für 144 Kern-Einträge (Kap. 1–5); Nachträge Zeune 1815, Döring 1840, Grosse 1997, Bierwisch/Johnson 1961, Behmel 2001, Legerlotz, Terra-X-Dokumentation, Philatelie-Register (Michel 488–493); 5 Dubletten des Gapfills entfernt (Audit-Fehlalarm)
 - **v1.6 (illustrators complete)** — 626 Einträge: Illustratoren-Linie vervollständigt (Kap. 10 = 67): Julius Hübner (21 Holzschnitte Wigand 1840/41), Eduard Bendemann (10), Hermann Stilke (4), Elektrine Stuntz (erste illustrierte Ausgabe 1812), Friedrich Unger, L. W. Gubitz (1842), Frank Kirchbach (Drachenburg-Fresken 1882–84), Wigand-Holzschneider (Bürkner, Unzelmann u. a.), Erika Rupert, Albrecht Glenz, Adolf Kloska, Nogin/Muhr (Linz); Nettlich-Skulpturenmeile 2002–05 zugeordnet; von der Hagens Erstübersetzung 1807 (ED)
+- **v1.7 (Czeschka detail)** — 627 Einträge: Czeschka-Werkverzeichnis vollständig dokumentiert (Kap. 10): Erstausgabe Gerlach & Wiedling 1908/09 (Jugendbücherei Bd. 22, 16 Farbillustrationen, Eckmann-Schrift), 8 Doppeltafeln mit MoMA-Objektnummern 22.1981.1–8, Druck Reisser, Zuckerkandl-Rezeption 1909, Berman-Originale; Urheberrechtslage dokumentiert

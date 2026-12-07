@@ -92,6 +92,15 @@ if data9:
     data1.ED.extend(data9.ED_X3)
     data8.DETAIL.update(data9.DETAIL9)
 
+# Expansion VI: Czeschka-Werkdetailierung
+try:
+    import data10
+except ImportError:
+    data10 = None
+if data10:
+    data3.KUNST.extend(data10.KUENSTLER_XX)
+    data8.DETAIL.update(data10.DETAIL10)
+
 BILDUNTITEL = {
     "01_nibelungenlied_codex_c.jpg": "Nibelungenlied, Handschrift C (Cod. Donaueschingen 63), Fol. 1r – Badische Landesbibliothek Karlsruhe (UNESCO-Weltdokumentenerbe)",
     "02_codex_a_muenchen.jpg": "Nibelungenlied, Leithandschrift A (BSB Cgm 34), Bl. 1r – Bayerische Staatsbibliothek München (UNESCO-Weltdokumentenerbe)",
