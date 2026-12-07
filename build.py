@@ -27,6 +27,17 @@ def detail_for(titel):
     best = max((k for k in data8.DETAIL if k in titel), key=len, default=None)
     return data8.DETAIL.get(best, "") if best else ""
 
+try:
+    import data12
+except ImportError:
+    data12 = None
+
+def links_for(titel):
+    if not data12:
+        return ""
+    best = max((k for k in data12.LINKS if k in titel), key=len, default=None)
+    return " · ".join(data12.LINKS.get(best, [])) if best else ""
+
 from docx import Document
 from docx.shared import Pt, Cm, RGBColor
 from docx.enum.text import WD_ALIGN_PARAGRAPH
@@ -138,7 +149,7 @@ def build_xlsx(pfad):
     ws = wb.active
     ws.title = "Gesamtliste"
     headers = ["Nr.", "Kapitel", "Titel", "Jahr / Zeit", "Urheber", "Medium / Gattung",
-               "Sprache", "Beschreibung (DE)", "Summary (EN)", "Details"]
+               "Sprache", "Beschreibung (DE)", "Summary (EN)", "Details", "Links"]
     ws.append(headers)
     hf = Font(bold=True, color="FFFFFF")
     hfill = PatternFill("solid", fgColor="4A3B2A")
@@ -153,8 +164,8 @@ def build_xlsx(pfad):
         kat_zaehler[kap] = len(eintraege)
         for t, jahr, urh, med, spr, de, en in eintraege:
             nr += 1
-            ws.append([nr, kap.split("·")[0].strip(), t, jahr, urh, med, spr, de, en, detail_for(t)])
-    widths = [6, 12, 52, 22, 42, 38, 18, 90, 90, 70]
+            ws.append([nr, kap.split("·")[0].strip(), t, jahr, urh, med, spr, de, en, detail_for(t), links_for(t)])
+    widths = [6, 12, 52, 22, 42, 38, 18, 90, 90, 70, 55]
     for i, w in enumerate(widths, 1):
         ws.column_dimensions[get_column_letter(i)].width = w
     for row in ws.iter_rows(min_row=2):
@@ -206,6 +217,13 @@ def add_entry(doc, t, jahr, urh, med, spr, de, en):
         dr.font.size = Pt(8.5)
         dr.font.color.rgb = RGBColor(0x33, 0x55, 0x33)
         dt.paragraph_format.space_after = Pt(2)
+    lnk = links_for(t)
+    if lnk:
+        lt = doc.add_paragraph()
+        lr = lt.add_run("Links: " + lnk)
+        lr.font.size = Pt(8)
+        lr.font.color.rgb = RGBColor(0x22, 0x44, 0x88)
+        lt.paragraph_format.space_after = Pt(2)
     pd = doc.add_paragraph(de)
     pd.paragraph_format.space_after = Pt(2)
     for r_ in pd.runs: r_.font.size = Pt(10)
